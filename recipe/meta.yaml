@@ -1,6 +1,6 @@
 {% set name = "pyexcel-xlsx" %}
-{% set version = "0.6.1" %}
-{% set sha256 = "80b7985d394b73abf5c52212027bbbc0c7f6090192bcbc76403f8672d74c7960" %}
+{% set version = "0.6.2" %}
+{% set sha256 = "e5d798ec4854fc364485a98bea8b00010c4be80f623ed17493853d7d45a9dc8a" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
