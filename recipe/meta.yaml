@@ -1,6 +1,6 @@
 {% set name = "pyexcel-xlsx" %}
-{% set version = "0.6.3" %}
-{% set sha256 = "e941a9cf70a29f54677f78ccd55c347615e33fa31f7a5c5f95a608e45c55ce16" %}
+{% set version = "0.6.4" %}
+{% set sha256 = "b5113c9dfff6942510a2178e00ff5b5c73ee984582676b5c907674581e642b3e" %}
 
 package:
   name: {{ name|lower }}
